@@ -3,7 +3,7 @@
 **Application:** Construction Calculator  
 **Publisher:** RidgeRoad Studios  
 **Platforms:** iOS and iPadOS (planned)  
-**Support contact:** ridgeroadapps@gmail.com
+**Support contact:** ridgeroadstudios@gmail.com
 
 ## Pages assigned to this app
 - Support and FAQ: [Construction Calculator Support](../../construction-calculator/index.html)

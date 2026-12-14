@@ -28,4 +28,4 @@ Health Tracker 是用于整理药物、预约、疫苗、就诊笔记和其他�
 
 记录区域可编辑或删除条目；删除前请确认。**Medication History** 位于 Meds/Vitamins 页面底部。可以归档或打印历史记录。在 **Backup and transfer** 中将整个笔记本导出为 JSON，再导入其他设备。导出文件未加密，包含敏感健康信息，请妥善保管。导入会添加缺少的记录，不会替换现有记录。
 
-删除人员会移除该人员的本地记录和提醒；若是最后一人，应用会创建空白资料。导出文件需单独管理。主屏幕底部有 **Help** 和 **Privacy Policy**。联系支持时请勿附上健康信息： [ridgeroadapps@gmail.com](mailto:ridgeroadapps@gmail.com)。
+删除人员会移除该人员的本地记录和提醒；若是最后一人，应用会创建空白资料。导出文件需单独管理。主屏幕底部有 **Help** 和 **Privacy Policy**。联系支持时请勿附上健康信息： [ridgeroadstudios@gmail.com](mailto:ridgeroadstudios@gmail.com)。

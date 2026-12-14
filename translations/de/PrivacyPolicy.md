@@ -35,4 +35,4 @@ Einträge bleiben erhalten, bis Sie sie löschen, eine Person dauerhaft löschen
 
 ## Daten anderer Personen und Kontakt
 
-Für Angaben zu anderen Personen benötigen Sie deren Berechtigung. Fragen zu Datenschutz oder Support: [ridgeroadapps@gmail.com](mailto:ridgeroadapps@gmail.com). Senden Sie keine Gesundheitsdaten, sensiblen Bildschirmfotos oder Exporte. Befolgen Sie bei medizinischen Entscheidungen die Hinweise Ihres Arztes und Apothekers; Health Tracker ersetzt keine professionelle Versorgung.
+Für Angaben zu anderen Personen benötigen Sie deren Berechtigung. Fragen zu Datenschutz oder Support: [ridgeroadstudios@gmail.com](mailto:ridgeroadstudios@gmail.com). Senden Sie keine Gesundheitsdaten, sensiblen Bildschirmfotos oder Exporte. Befolgen Sie bei medizinischen Entscheidungen die Hinweise Ihres Arztes und Apothekers; Health Tracker ersetzt keine professionelle Versorgung.

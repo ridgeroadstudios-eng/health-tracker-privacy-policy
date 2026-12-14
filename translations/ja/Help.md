@@ -28,4 +28,4 @@ Health Tracker は薬、予約、ワクチン、受診メモ、その他の健�
 
 記録は編集・削除できます。削除前に確認してください。**Medication History** は Meds/Vitamins の下部にあります。履歴を保存または印刷できます。**Backup and transfer** で暗号化されていない JSON を書き出して別の端末に読み込めます。ファイルには機微な健康情報が含まれるため、安全に保管してください。読み込みは不足分を追加し、既存記録は置き換えません。
 
-人物削除はその人物の端末内記録と通知を削除します。最後の人物を削除すると空のプロフィールが作成されます。書き出しファイルは別途管理してください。ホーム画面下部に **Help** と **Privacy Policy** があります。サポートには健康情報を含めず [ridgeroadapps@gmail.com](mailto:ridgeroadapps@gmail.com) へ連絡してください。
+人物削除はその人物の端末内記録と通知を削除します。最後の人物を削除すると空のプロフィールが作成されます。書き出しファイルは別途管理してください。ホーム画面下部に **Help** と **Privacy Policy** があります。サポートには健康情報を含めず [ridgeroadstudios@gmail.com](mailto:ridgeroadstudios@gmail.com) へ連絡してください。

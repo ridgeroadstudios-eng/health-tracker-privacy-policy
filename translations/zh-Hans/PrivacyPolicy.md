@@ -35,4 +35,4 @@ Apple 可能根据设备和 iCloud 设置备份应用数据。导出的文件可
 
 ## 他人信息和联系方式
 
-只有在获得授权时才输入他人信息。隐私或支持问题请联系 [ridgeroadapps@gmail.com](mailto:ridgeroadapps@gmail.com)。请勿发送健康信息、含敏感内容的截图或导出文件。医疗决定请遵循医生和药剂师的建议；Health Tracker 不能替代专业医疗服务。
+只有在获得授权时才输入他人信息。隐私或支持问题请联系 [ridgeroadstudios@gmail.com](mailto:ridgeroadstudios@gmail.com)。请勿发送健康信息、含敏感内容的截图或导出文件。医疗决定请遵循医生和药剂师的建议；Health Tracker 不能替代专业医疗服务。

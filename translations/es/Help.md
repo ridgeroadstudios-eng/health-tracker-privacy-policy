@@ -28,4 +28,4 @@ Las secciones de **Ajustes** se abren por separado: información personal, idiom
 
 Las áreas de registros permiten editar o eliminar una entrada tras confirmar. **Historial de medicamentos** está al final de Medicamentos/Vitaminas. Puedes archivar o imprimir el historial. En **Copia y transferencia**, exporta toda la libreta como JSON para importarla en otro dispositivo. El archivo contiene datos sensibles y no está cifrado; protégelo. Importar añade registros que falten sin reemplazar los existentes.
 
-Eliminar una persona borra sus registros locales y avisos; si era la última, se crea un perfil vacío. Las exportaciones son copias aparte. Los enlaces **Ayuda** y **Privacy Policy** están al pie de la pantalla principal. Para soporte, escribe a [ridgeroadapps@gmail.com](mailto:ridgeroadapps@gmail.com) sin incluir datos de salud.
+Eliminar una persona borra sus registros locales y avisos; si era la última, se crea un perfil vacío. Las exportaciones son copias aparte. Los enlaces **Ayuda** y **Privacy Policy** están al pie de la pantalla principal. Para soporte, escribe a [ridgeroadstudios@gmail.com](mailto:ridgeroadstudios@gmail.com) sin incluir datos de salud.

@@ -49,6 +49,6 @@ The notebook is intended for an individual or their caregiver. If you enter info
 
 ## Contact
 
-For support or privacy questions, email [ridgeroadapps@gmail.com](mailto:ridgeroadapps@gmail.com). Include your device model, app version, and the steps that led to the issue. Do not include health details, screenshots containing health information, or notebook export files.
+For support or privacy questions, email [ridgeroadstudios@gmail.com](mailto:ridgeroadstudios@gmail.com). Include your device model, app version, and the steps that led to the issue. Do not include health details, screenshots containing health information, or notebook export files.
 
 For medical decisions, follow your clinician’s and pharmacist’s instructions. Do not rely on this app as a substitute for professional medical care.

@@ -28,4 +28,4 @@ Health Tracker는 약, 예약, 백신, 진료 메모와 기타 건강 정보를 
 
 기록은 확인 후 수정하거나 삭제할 수 있습니다. **Medication History**는 Meds/Vitamins 화면 아래에 있습니다. 기록을 보관하거나 인쇄할 수 있습니다. **Backup and transfer**에서 전체 노트를 암호화되지 않은 JSON으로 내보내 다른 기기에 가져오세요. 민감한 건강 정보가 들어 있으므로 안전하게 보관하세요. 가져오기는 누락된 기록만 추가합니다.
 
-사람을 삭제하면 그 사람의 로컬 기록과 알림이 제거됩니다. 마지막 사람을 삭제하면 빈 프로필이 만들어집니다. 내보낸 파일은 별도로 관리하세요. 홈 화면 아래에 **Help**와 **Privacy Policy**가 있습니다. 지원 메일에는 건강 정보를 포함하지 말고 [ridgeroadapps@gmail.com](mailto:ridgeroadapps@gmail.com)으로 문의하세요.
+사람을 삭제하면 그 사람의 로컬 기록과 알림이 제거됩니다. 마지막 사람을 삭제하면 빈 프로필이 만들어집니다. 내보낸 파일은 별도로 관리하세요. 홈 화면 아래에 **Help**와 **Privacy Policy**가 있습니다. 지원 메일에는 건강 정보를 포함하지 말고 [ridgeroadstudios@gmail.com](mailto:ridgeroadstudios@gmail.com)으로 문의하세요.

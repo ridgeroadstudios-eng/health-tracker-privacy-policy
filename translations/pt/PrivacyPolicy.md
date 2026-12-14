@@ -35,4 +35,4 @@ Os registros permanecem até você excluí-los, excluir permanentemente uma pess
 
 ## Dados de outras pessoas e contato
 
-Insira informações de outra pessoa somente se tiver autorização. Para suporte ou dúvidas de privacidade: [ridgeroadapps@gmail.com](mailto:ridgeroadapps@gmail.com). Não envie dados de saúde, capturas sensíveis nem arquivos exportados. Para decisões médicas, siga as orientações do profissional de saúde e farmacêutico; Health Tracker não substitui atendimento profissional.
+Insira informações de outra pessoa somente se tiver autorização. Para suporte ou dúvidas de privacidade: [ridgeroadstudios@gmail.com](mailto:ridgeroadstudios@gmail.com). Não envie dados de saúde, capturas sensíveis nem arquivos exportados. Para decisões médicas, siga as orientações do profissional de saúde e farmacêutico; Health Tracker não substitui atendimento profissional.

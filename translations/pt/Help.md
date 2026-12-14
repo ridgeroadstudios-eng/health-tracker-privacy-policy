@@ -28,4 +28,4 @@ As áreas de **Ajustes** abrem separadamente: informações pessoais, idioma, ta
 
 As áreas permitem editar ou excluir registros após confirmação. **Histórico de medicamentos** fica no fim de Medicamentos/Vitaminas. Você pode arquivar ou imprimir o histórico. Em **Backup e transferência**, exporte todo o caderno em JSON para importar em outro dispositivo. O arquivo tem dados de saúde sensíveis e não é criptografado; proteja-o. A importação adiciona registros ausentes sem substituir os existentes.
 
-Excluir uma pessoa remove seus registros locais e lembretes; se era a única, um perfil vazio é criado. Exportações são cópias separadas. Os links **Ajuda** e **Privacy Policy** ficam na parte inferior da tela inicial. Para suporte, escreva para [ridgeroadapps@gmail.com](mailto:ridgeroadapps@gmail.com) sem incluir dados de saúde.
+Excluir uma pessoa remove seus registros locais e lembretes; se era a única, um perfil vazio é criado. Exportações são cópias separadas. Os links **Ajuda** e **Privacy Policy** ficam na parte inferior da tela inicial. Para suporte, escreva para [ridgeroadstudios@gmail.com](mailto:ridgeroadstudios@gmail.com) sem incluir dados de saúde.

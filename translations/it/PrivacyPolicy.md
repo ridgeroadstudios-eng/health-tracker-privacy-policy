@@ -35,4 +35,4 @@ I dati restano fino alla cancellazione di singoli record o di una persona, alla 
 
 ## Dati di altre persone e contatti
 
-Inserisci i dati di altre persone solo se sei autorizzato. Per supporto o domande sulla privacy: [ridgeroadapps@gmail.com](mailto:ridgeroadapps@gmail.com). Non inviare dati sanitari, schermate sensibili o file esportati. Per decisioni mediche segui le indicazioni del tuo medico e farmacista; Health Tracker non sostituisce le cure professionali.
+Inserisci i dati di altre persone solo se sei autorizzato. Per supporto o domande sulla privacy: [ridgeroadstudios@gmail.com](mailto:ridgeroadstudios@gmail.com). Non inviare dati sanitari, schermate sensibili o file esportati. Per decisioni mediche segui le indicazioni del tuo medico e farmacista; Health Tracker non sostituisce le cure professionali.

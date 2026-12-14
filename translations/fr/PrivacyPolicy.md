@@ -35,4 +35,4 @@ Les dossiers restent jusqu’à leur suppression, à la suppression permanente d
 
 ## Autres personnes et contact
 
-Si vous saisissez les renseignements d’une autre personne, assurez-vous d’y être autorisé. Pour toute question de confidentialité ou de soutien : [ridgeroadapps@gmail.com](mailto:ridgeroadapps@gmail.com). N’envoyez pas de données de santé, de capture d’écran sensible ni d’export. Pour les décisions médicales, suivez les conseils de votre clinicien ou pharmacien; Health Tracker ne remplace pas les soins professionnels.
+Si vous saisissez les renseignements d’une autre personne, assurez-vous d’y être autorisé. Pour toute question de confidentialité ou de soutien : [ridgeroadstudios@gmail.com](mailto:ridgeroadstudios@gmail.com). N’envoyez pas de données de santé, de capture d’écran sensible ni d’export. Pour les décisions médicales, suivez les conseils de votre clinicien ou pharmacien; Health Tracker ne remplace pas les soins professionnels.

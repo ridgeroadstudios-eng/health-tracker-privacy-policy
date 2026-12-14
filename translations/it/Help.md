@@ -28,4 +28,4 @@ Le sezioni di **Impostazioni** si aprono singolarmente: informazioni personali, 
 
 Le aree dei record offrono modifica e cancellazione con conferma. **Cronologia medicinali** è in fondo a Medicinali/Vitamine. Puoi archiviare o stampare la cronologia. In **Backup e trasferimento** esporta il quaderno completo in JSON per importarlo su un altro dispositivo. Il file contiene dati sanitari sensibili non crittografati: proteggilo. L’importazione aggiunge i record mancanti senza sostituire quelli esistenti.
 
-Eliminare una persona cancella i suoi record locali e promemoria; se è l’ultima, viene creato un profilo vuoto. Le esportazioni sono copie separate. I link **Aiuto** e **Privacy Policy** sono in fondo alla Home. Per assistenza scrivi a [ridgeroadapps@gmail.com](mailto:ridgeroadapps@gmail.com) senza includere dati sanitari.
+Eliminare una persona cancella i suoi record locali e promemoria; se è l’ultima, viene creato un profilo vuoto. Le esportazioni sono copie separate. I link **Aiuto** e **Privacy Policy** sono in fondo alla Home. Per assistenza scrivi a [ridgeroadstudios@gmail.com](mailto:ridgeroadstudios@gmail.com) senza includere dati sanitari.

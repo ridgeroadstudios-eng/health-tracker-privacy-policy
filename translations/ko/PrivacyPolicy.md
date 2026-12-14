@@ -35,4 +35,4 @@ Apple은 기기와 iCloud 설정에 따라 앱 데이터를 백업할 수 있습
 
 ## 다른 사람의 정보 및 연락처
 
-권한이 있을 때만 다른 사람의 정보를 입력하세요. 개인정보 또는 지원 문의: [ridgeroadapps@gmail.com](mailto:ridgeroadapps@gmail.com). 건강 정보, 민감한 화면 캡처 또는 내보낸 파일을 보내지 마세요. 의료 결정은 의사와 약사의 지시를 따르세요. Health Tracker는 전문 의료 서비스를 대신하지 않습니다.
+권한이 있을 때만 다른 사람의 정보를 입력하세요. 개인정보 또는 지원 문의: [ridgeroadstudios@gmail.com](mailto:ridgeroadstudios@gmail.com). 건강 정보, 민감한 화면 캡처 또는 내보낸 파일을 보내지 마세요. 의료 결정은 의사와 약사의 지시를 따르세요. Health Tracker는 전문 의료 서비스를 대신하지 않습니다.

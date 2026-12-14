@@ -3,7 +3,7 @@
 **Application:** My Health Notebook  
 **Publisher:** Dean Bergstrom (Ridge Road Studios)  
 **Platforms:** iOS, iPadOS, paired Apple Watch where supported  
-**Support contact:** ridgeroadapps@gmail.com
+**Support contact:** ridgeroadstudios@gmail.com
 
 ## Pages assigned to this app
 - Support and FAQ: [My Health Notebook Support](../../my-health-notebook/index.html)

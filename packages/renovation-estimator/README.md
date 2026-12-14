@@ -3,7 +3,7 @@
 **Application:** Renovation Estimator  
 **Publisher:** RidgeRoad Studios  
 **Platform:** iOS  
-**Support contact:** ridgeroadapps@gmail.com
+**Support contact:** ridgeroadstudios@gmail.com
 
 ## Pages assigned to this app
 - Support and FAQ: [Renovation Estimator Support](../../renovation-estimator/index.html)
