@@ -24,12 +24,14 @@ Health Tracker keeps a local notebook of people’s medicines, appointments, vac
 3. Enter the person’s name and any available role or specialty, phone number and phone type, email, address, or notes. Select **Save**.
 4. Select a saved care team member when adding an appointment or medicine. You can open a care team entry to review its contact details, edit it by selecting the entry, or delete it with the trash button.
 
-## Create an appointment and use Today
+## Create an appointment and use Calendar
 
 1. Open **Appointments** and select **Add appointment**.
 2. Enter the appointment details, date and time, location, and any notes. Choose a care team member if you want to link one.
 3. To receive a reminder, turn on **Remind me before** and choose how far ahead it should arrive. Select **Save**.
-4. Open **Today** to review the current day’s hourly schedule. It includes scheduled medicine reminders and appointments for the selected person. The schedule scrolls to the current time. An appointment appears in its time slot; select it to open **Appointments**. A newly added appointment is highlighted in Today when it falls on the current day.
+4. Open **Calendar** and switch among the **Today**, **Week**, and **Month** views to review the selected person’s appointments on their scheduled dates. Select an appointment to open it.
+
+In **Appointments**, use the display selector to group the selected person’s appointments **By date** or **By care team**. Linked appointments appear under their care team member; appointments without a linked member appear in a separate group.
 
 ![Appointments screen with Add appointment action](Assets.xcassets/HelpAppointments.imageset/appointments.png)
 
@@ -90,7 +92,7 @@ The **Help** and **Privacy policy** links are at the bottom of the home screen.
 
 ## Review, archive, and print records
 
-Open **Record History** from a record area to review saved information. **Medication History** is available at the bottom of **Meds/Vitamins**. Use **Archive History** to save a JSON file for the selected person and record area, or **Print History** to open the device’s print dialog. Keep archives and printouts in a protected place.
+Open **Record History** from a record area to review saved information. **Medication History** is available at the bottom of **Meds/Vitamins**. Use **Archive History** to save a JSON file for the selected person and record area, or **Print History** to open the device’s print dialog. Keep archives and printouts in a protected place. Use the printer icon in a screen’s top toolbar to print a snapshot of what is currently visible; scroll to the content you need first. A printed screen may include health information.
 
 ## Delete records
 
