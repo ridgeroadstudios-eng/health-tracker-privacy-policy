@@ -6,8 +6,10 @@ This is a static website stored alongside the existing `PrivacyPolicy.md` file. 
 
 To enable public GitHub Pages, go to Repository Settings → Pages → Deploy from a branch → main → /(root) → Save. This requires repository administrative permission. Check the resulting URL before adding it to App Store Connect.
 
-Suggested Support URL: https://ridgeroadstudios-eng.github.io/my-health-notebook-privacy-policy/renovation-estimator/
-Suggested Marketing URL: https://ridgeroadstudios-eng.github.io/my-health-notebook-privacy-policy/
+General Support URL: https://ridgeroadstudios-eng.github.io/my-health-notebook-privacy-policy/support/
+Health Tracker Support URL: https://ridgeroadstudios-eng.github.io/my-health-notebook-privacy-policy/health-tracker/
+Health Tracker Privacy URL: https://ridgeroadstudios-eng.github.io/my-health-notebook-privacy-policy/health-tracker/privacy/
+Marketing URL: https://ridgeroadstudios-eng.github.io/my-health-notebook-privacy-policy/
 
 Privacy notice for Renovation Estimator and Construction Calculator still needs a verified, app-specific policy. Their current placeholders are not suitable as finalized App Store privacy-policy URLs.
 
