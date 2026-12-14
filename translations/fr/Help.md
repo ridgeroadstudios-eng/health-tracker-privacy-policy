@@ -14,7 +14,7 @@ Depuis l’accueil, touchez **Ajouter une personne**, saisissez un nom puis **En
 
 Choisissez la personne, ouvrez **Équipe soignante**, puis **Ajouter un membre de l’équipe soignante**. Saisissez le nom, le rôle, téléphone et type de téléphone (cellulaire ou domicile), courriel, adresse ou notes, puis enregistrez. Sélectionnez ensuite ce professionnel lors de la création d’un médicament ou d’un rendez-vous.
 
-Dans **Rendez-vous**, touchez **Ajouter un rendez-vous**, saisissez date, heure et détails, choisissez éventuellement un professionnel et configurez un rappel. **Aujourd’hui** affiche l’horaire par heure de la personne sélectionnée, défile vers l’heure actuelle et montre les rendez-vous du jour. Touchez un rendez-vous pour l’ouvrir; un nouveau rendez-vous du jour est mis en évidence.
+Dans **Rendez-vous**, touchez **Ajouter un rendez-vous**, saisissez la date, l’heure et les détails, puis choisissez éventuellement un professionnel et un rappel. Dans **Calendrier**, passez entre **Aujourd’hui**, **Semaine** et **Mois** pour voir les rendez-vous à leurs dates. Dans **Rendez-vous**, regroupez-les **Par date** ou **Par équipe soignante**; ceux sans professionnel associé apparaissent dans un groupe distinct.
 
 ## Médicaments, vaccins et notes
 
@@ -29,3 +29,7 @@ Les sections des **Réglages** se développent séparément : informations perso
 Les zones de dossiers permettent de modifier ou supprimer une entrée après confirmation. **Historique des médicaments** se trouve au bas de l’écran Médicaments/Vitamines. Vous pouvez archiver ou imprimer l’historique. Dans **Sauvegarde et transfert**, exportez le carnet complet en JSON pour l’importer sur un autre appareil. Ce fichier contient des renseignements sensibles et n’est pas chiffré; protégez-le. L’import ajoute les dossiers absents et ne remplace pas les dossiers existants.
 
 Supprimer une personne efface ses dossiers locaux et rappels; supprimer la dernière crée un profil vide. Les exports restent séparés et doivent être supprimés à part. Les liens **Aide** et **Privacy Policy** sont au bas de l’accueil. Pour l’aide, écrivez à [ridgeroadstudios@gmail.com](mailto:ridgeroadstudios@gmail.com) sans joindre de données de santé.
+
+## Imprimer l’écran
+
+Touchez l’icône d’imprimante dans la barre supérieure pour imprimer un instantané de l’écran actuellement visible. Faites défiler jusqu’au contenu souhaité avant de lancer l’impression. L’impression peut afficher des renseignements de santé personnels.
