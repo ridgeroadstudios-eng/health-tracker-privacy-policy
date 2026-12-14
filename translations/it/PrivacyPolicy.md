@@ -33,6 +33,8 @@ Puoi esportare l’intero quaderno in un file JSON non crittografato e importarl
 
 I dati restano fino alla cancellazione di singoli record o di una persona, alla cancellazione del quaderno locale o alla rimozione dell’app. La cancellazione richiede conferma. Cancellando l’ultima persona, viene creato un nuovo profilo vuoto. Eliminare un medicinale annulla promemoria e azioni di dose in attesa, ma conserva cronologia delle dosi ed effetti collaterali; eliminare un professionista non elimina appuntamenti o medicinali collegati. **Cancella tutti i dati locali** rimuove profili, record, notifiche e azioni in attesa e ripristina blocco e dimensione del testo. Non elimina esportazioni, backup o vecchie condivisioni. La rimozione dell’app segue il comportamento del sistema operativo.
 
+
+La funzione di stampa della schermata crea un’istantanea di ciò che è visibile nell’app in quel momento. Può includere informazioni sanitarie personali. Proteggi le stampe come gli altri documenti sanitari sensibili.
 ## Dati di altre persone e contatti
 
 Inserisci i dati di altre persone solo se sei autorizzato. Per supporto o domande sulla privacy: [ridgeroadstudios@gmail.com](mailto:ridgeroadstudios@gmail.com). Non inviare dati sanitari, schermate sensibili o file esportati. Per decisioni mediche segui le indicazioni del tuo medico e farmacista; Health Tracker non sostituisce le cure professionali.
