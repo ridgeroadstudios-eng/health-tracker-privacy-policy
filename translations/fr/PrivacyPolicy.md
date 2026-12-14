@@ -33,6 +33,8 @@ Vous pouvez exporter le carnet complet en JSON non chiffré et l’importer sur 
 
 Les dossiers restent jusqu’à leur suppression, à la suppression permanente d’une personne, à l’effacement du carnet local ou au retrait de l’app. Les suppressions demandent confirmation. Supprimer la dernière personne crée ensuite un nouveau profil vide. Supprimer un médicament annule ses rappels et actions de dose en attente, mais conserve l’historique de dose et les effets secondaires; supprimer un professionnel ne supprime pas les dossiers qui le citent. **Effacer toutes les données locales** supprime profils et dossiers, notifications et actions en attente, puis réinitialise le verrouillage et la taille du texte. Les exports, sauvegardes et anciens partages ne sont pas effacés. Le retrait de l’app suit le comportement du système d’exploitation.
 
+
+L’impression de l’écran crée un instantané du contenu visible dans l’app à ce moment-là. Il peut inclure des renseignements de santé personnels. Protégez les impressions comme tout autre document de santé sensible.
 ## Autres personnes et contact
 
 Si vous saisissez les renseignements d’une autre personne, assurez-vous d’y être autorisé. Pour toute question de confidentialité ou de soutien : [ridgeroadstudios@gmail.com](mailto:ridgeroadstudios@gmail.com). N’envoyez pas de données de santé, de capture d’écran sensible ni d’export. Pour les décisions médicales, suivez les conseils de votre clinicien ou pharmacien; Health Tracker ne remplace pas les soins professionnels.
