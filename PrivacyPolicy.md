@@ -35,7 +35,7 @@ Earlier versions of Health Tracker could create CloudKit caregiver shares and tr
 
 Settings can export the full notebook as a JSON file and import a notebook file on another device. A full export includes profiles and their saved fields, along with medicines and their history, dose records, appointments, care providers, vaccinations, health details, visit notes, and side-effect entries. The JSON file is not encrypted and can be read as text. Protect it and delete it when it is no longer needed. Exporting uses a destination you choose; the file is not sent to Ridge Road Studios. Import adds records whose identifiers are not already on the device and does not overwrite existing records. App settings and notification permissions are not transferred. The app may schedule local reminders for imported records, subject to the device’s notification settings.
 
-You can also create a JSON archive for selected history records or print selected history using the system print options. Any file or print destination you choose may retain a copy under its own settings and terms.
+You can also create a JSON archive for selected history records or print the visible app screen or selected history using the system print options. A printed screen may show personal health information visible at the time. Any file or print destination you choose may retain a copy under its own settings and terms.
 
 ## Retention and deletion
 
