@@ -33,6 +33,8 @@ Puedes exportar toda la libreta a un archivo JSON sin cifrar e importarlo en otr
 
 Los registros permanecen hasta que los elimines, borres permanentemente a una persona, borres la libreta local o quites la app. Se pide confirmación. Si borras a la última persona, se crea un perfil vacío nuevo. Al borrar un medicamento se cancelan sus avisos y acciones de dosis pendientes, pero se conservan el historial de dosis y los efectos secundarios; borrar un profesional no elimina citas ni medicamentos que lo mencionen. **Borrar todos los datos locales** elimina perfiles, registros, notificaciones y acciones pendientes, y restablece el bloqueo y el tamaño del texto. No borra exportaciones, copias de seguridad ni comparticiones antiguas. Al quitar la app se aplica el comportamiento del sistema operativo.
 
+
+La opción para imprimir la pantalla crea una instantánea de lo que se ve en la app en ese momento. Puede mostrar información de salud personal. Protege las impresiones como otros documentos médicos sensibles.
 ## Información de otras personas y contacto
 
 Si introduces datos de otra persona, asegúrate de tener autorización. Para dudas de privacidad o soporte, escribe a [ridgeroadstudios@gmail.com](mailto:ridgeroadstudios@gmail.com). No envíes datos de salud, capturas sensibles ni archivos exportados. Para decisiones médicas, sigue las indicaciones de tu profesional de salud o farmacéutico; Health Tracker no sustituye la atención profesional.
