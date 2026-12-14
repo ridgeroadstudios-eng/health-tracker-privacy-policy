@@ -33,6 +33,8 @@ Sie können das vollständige Notizbuch als unverschlüsselte JSON-Datei exporti
 
 Einträge bleiben erhalten, bis Sie sie löschen, eine Person dauerhaft löschen, das lokale Notizbuch löschen oder die App entfernen. Löschungen erfordern Bestätigung. Wird die letzte Person gelöscht, entsteht ein neues leeres Profil. Beim Löschen eines Medikaments werden zugehörige Erinnerungen und ausstehende Dosisaktionen abgebrochen; Dosisverlauf und Nebenwirkungen bleiben erhalten. Das Löschen eines Teammitglieds entfernt keine verknüpften Termine oder Medikamente. **Alle lokalen Notizbuchdaten löschen** entfernt Profile, Einträge, Mitteilungen und ausstehende Aktionen und setzt Sperre sowie Textgröße zurück. Exporte, Backups und frühere Freigaben bleiben bestehen. Das Entfernen der App richtet sich nach dem Betriebssystem.
 
+
+Wenn Sie den Druckbefehl für den Bildschirm verwenden, wird eine Momentaufnahme des gerade sichtbaren App-Bildschirms gedruckt. Sie kann persönliche Gesundheitsdaten enthalten. Behandeln Sie Ausdrucke wie andere sensible Gesundheitsunterlagen.
 ## Daten anderer Personen und Kontakt
 
 Für Angaben zu anderen Personen benötigen Sie deren Berechtigung. Fragen zu Datenschutz oder Support: [ridgeroadstudios@gmail.com](mailto:ridgeroadstudios@gmail.com). Senden Sie keine Gesundheitsdaten, sensiblen Bildschirmfotos oder Exporte. Befolgen Sie bei medizinischen Entscheidungen die Hinweise Ihres Arztes und Apothekers; Health Tracker ersetzt keine professionelle Versorgung.
