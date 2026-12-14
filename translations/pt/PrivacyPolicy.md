@@ -33,6 +33,8 @@ Você pode exportar o caderno completo em JSON sem criptografia e importá-lo em
 
 Os registros permanecem até você excluí-los, excluir permanentemente uma pessoa, apagar o caderno local ou remover o app. A exclusão requer confirmação. Ao excluir a última pessoa, um novo perfil vazio é criado. Excluir um medicamento cancela lembretes e ações de dose pendentes, mas preserva o histórico de doses e efeitos colaterais; excluir um profissional não remove consultas ou medicamentos que o referenciam. **Apagar todos os dados locais** remove perfis, registros, notificações e ações pendentes e redefine bloqueio e tamanho do texto. Não apaga exportações, backups ou compartilhamentos antigos. Remover o app segue o comportamento do sistema operacional.
 
+
+A opção de imprimir a tela cria uma captura do conteúdo visível no app naquele momento. Ela pode incluir informações pessoais de saúde. Proteja as impressões como outros documentos médicos confidenciais.
 ## Dados de outras pessoas e contato
 
 Insira informações de outra pessoa somente se tiver autorização. Para suporte ou dúvidas de privacidade: [ridgeroadstudios@gmail.com](mailto:ridgeroadstudios@gmail.com). Não envie dados de saúde, capturas sensíveis nem arquivos exportados. Para decisões médicas, siga as orientações do profissional de saúde e farmacêutico; Health Tracker não substitui atendimento profissional.
