@@ -85,8 +85,18 @@ Each Settings area opens separately. Select a section to expand it.
 - **Reminder Alerts and Status:** Choose whether reminders play a sound or show medicine name and dose. Check reminder status, select **Check reminders now**, or open device notification settings if alerts are not appearing.
 - **Privacy and app lock:** Turn on **Require Face ID or Touch ID to open**. A device passcode is used if biometrics are unavailable; set a passcode on the device first.
 - **About:** Read what Health Tracker helps you organize and check the installed version and build. The notebook is stored on this device. Health Tracker does not provide medical advice.
-- **Backup and transfer:** Export the full notebook to JSON or import a notebook file. Import adds missing records and keeps existing records. The exported JSON contains sensitive health information and is unencrypted; it does not include app settings or notification permissions. Keep it somewhere protected.
+- **Backup and transfer:** Export the full notebook as a password-encrypted JSON file or plain JSON, or import either format. Encrypted files require their passphrase to open; Health Tracker does not save or recover it. Plain JSON contains unencrypted sensitive health information. Choose Add to keep existing records, or Restore to replace one person’s records or the whole notebook after saving a recovery backup. App settings and notification permissions are not transferred.
 - **Delete local notebook data:** Permanently erase all local profiles and notebook records, clear Health Tracker notifications, and reset some app settings. Confirm only if you intend to erase the notebook. Exported files and any earlier iCloud shares are not erased by this action.
+
+## Search records and health records
+
+Use **Search records** on the home screen to find text in the selected person’s appointments, care providers, medicines, health details, visit notes, dose history, and side-effect entries. Search is read-only and stays on this device.
+
+Open **Health records & reports** to record emergency contacts, allergies or conditions, blood pressure, glucose, laboratory results, procedures and hospital stays. Add medical document attachments (unlocked PDF, JPEG or PNG files up to 5 MB each), edit saved records by selecting them, and delete using the available controls. The full archive limit is 25 MiB including encoded attachments.
+
+A physician summary can be prepared for a selected person and a 7, 30 or 90 day period. The adherence percentage counts only doses explicitly marked taken, skipped or missed; unlogged doses are not counted. Review the PDF before saving it. PDFs and printouts are not encrypted. Full-notebook and selected-history JSON archives can be password-encrypted; plain JSON exports remain unencrypted.
+
+Under **Vaccines**, use **Schedule booster** on a recorded vaccine to create an appointment with a reminder lead time. Follow dates from your care team and manage the appointment separately.
 
 The **Help** and **Privacy policy** links are at the bottom of the home screen.
 
