@@ -7,7 +7,7 @@ Health Tracker is a personal notebook for organizing health information and remi
 
 ## Information you enter
 
-You can create profiles for people using the notebook. Profile fields include name, sex, height, weight, and birthdate; age is calculated from a saved birthdate. Notebook records can include medicines and vitamins, dose and prescription details, prescriber and pharmacy information, reminder settings, appointments, care-provider contact details, vaccinations, other health details, visit notes, dose history, and side-effect entries. These records may contain sensitive health information.
+You can create profiles for people using the notebook. Profile fields include name, sex, height, weight, and birthdate; age is calculated from a saved birthdate. Notebook records can include medicines and vitamins, dose and prescription details, prescriber and pharmacy information, reminder settings, appointments, care-provider contact details, vaccinations, other health details (including emergency contacts, allergies, conditions, blood pressure, glucose, laboratory results, procedures, and hospital stays), medical document attachments, visit notes, dose history, and side-effect entries. These records may contain sensitive health information.
 
 ## Storage and use
 
@@ -25,7 +25,7 @@ If you enable the app lock, the operating system asks you to authenticate with s
 
 ## Notifications
 
-Medicine dose, prescription renewal, refill, and appointment reminders are scheduled as local notifications on your device. Medicine names and doses are hidden in reminder text by default. In Settings, you can choose to show medicine details in alerts. Appointment alerts use a general message and do not include the appointment title or clinician. Your notification and Lock Screen settings determine what appears on your device. The operating system may delay or suppress alerts; Health Tracker cannot guarantee delivery.
+Medicine dose, prescription renewal, refill, and appointment reminders are scheduled as local notifications on your device. Medicine names and doses are hidden in reminder text by default. For medicine reminders, you may optionally enable the person’s name in the reminder. In Settings, you can choose to show medicine details in alerts. Appointment alerts use a general message and do not include the appointment title or clinician. Your notification and Lock Screen settings determine what appears on your device. The operating system may delay or suppress alerts; Health Tracker cannot guarantee delivery.
 
 ## Previously created iCloud shares and Watch data
 
@@ -33,9 +33,11 @@ Earlier versions of Health Tracker could create CloudKit caregiver shares and tr
 
 ## Export and transfer
 
-Settings can export the full notebook as a JSON file and import a notebook file on another device. A full export includes profiles and their saved fields, along with medicines and their history, dose records, appointments, care providers, vaccinations, health details, visit notes, and side-effect entries. The JSON file is not encrypted and can be read as text. Protect it and delete it when it is no longer needed. Exporting uses a destination you choose; the file is not sent to Ridge Road Studios. Import adds records whose identifiers are not already on the device and does not overwrite existing records. App settings and notification permissions are not transferred. The app may schedule local reminders for imported records, subject to the device’s notification settings.
+Settings can export the full notebook as either a password-encrypted JSON file or plain JSON, and import either format. A full export includes profiles and their saved fields, medicines and dose history, appointments, care providers, vaccinations, health details, medical document attachments, visit notes, and side-effect entries. Encrypted archives use a passphrase you choose; the app does not save or recover it, so keep it separately. Plain JSON is unencrypted and readable as text. Protect it and delete it when no longer needed. Exporting uses a destination you choose; the file is not sent to Ridge Road Studios.
 
-You can also create a JSON archive for selected history records or print the visible app screen or selected history using the system print options. A printed screen may show personal health information visible at the time. Any file or print destination you choose may retain a copy under its own settings and terms.
+When importing, choose Add to preserve existing records and add records with new identifiers. Restore can replace one person’s records or the entire notebook. Before a restore, the app requires a recovery archive to be saved. App settings and notification permissions are not transferred. The app may schedule local reminders for imported or restored records, subject to device notification settings.
+
+You can create password-encrypted or plain JSON archives for selected history records, or print the visible app screen or selected history. Physician summary PDFs and printouts are not encrypted and may show health information. Review and protect each file. Any file or print destination you choose may retain a copy under its own settings and terms.
 
 ## Retention and deletion
 
