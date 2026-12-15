@@ -1,6 +1,6 @@
 # Health Tracker Help
 
-**For iPhone, iPad, and Mac · Version 2.0.1**
+**User guide · Version 2.0.1 · Updated December 14, 2026**
 
 Health Tracker keeps a local notebook of people’s medicines, appointments, vaccinations, visit notes, and other health information. It can help you organize information for conversations with your care team. It does not provide medical advice. Follow your clinician’s and pharmacist’s instructions.
 
@@ -11,16 +11,16 @@ Health Tracker keeps a local notebook of people’s medicines, appointments, vac
 3. In **Settings → Personal information**, select the person and optionally add their birthdate, sex, height, or weight. Birthdate and the other details are saved on this device.
 4. Use the current-person selector at the top of the home screen to choose whose notebook you want to work with. The records you create are attached to the person currently selected.
 
-![Health Tracker home screen with current-person selector, Add person, and section buttons](Assets.xcassets/HelpHome.imageset/home.png)
+![Current Health Tracker home screen with person selector and health sections](assets/health-tracker-screen-16.png)
 
-![Settings Personal information screen with person selector, Add person, and profile fields](Assets.xcassets/HelpPersonalInformation.imageset/person-settings.png)
+![Current Personal information settings screen](assets/health-tracker-screen-14.png)
 
 ## Add a care team member
 
 1. On the home screen, select the person whose care team you are updating.
 2. Open **Care Team** and choose **Add Care Team Member**.
 
-![Add care provider form with role, contact, and notes fields](Assets.xcassets/HelpCareTeam.imageset/care-team.png)
+
 3. Enter the person’s name and any available role or specialty, phone number and phone type, email, address, or notes. Select **Save**.
 4. Select a saved care team member when adding an appointment or medicine. You can open a care team entry to review its contact details, edit it by selecting the entry, or delete it with the trash button.
 
@@ -33,9 +33,9 @@ Health Tracker keeps a local notebook of people’s medicines, appointments, vac
 
 In **Appointments**, use the display selector to group the selected person’s appointments **By date** or **By care team**. Linked appointments appear under their care team member; appointments without a linked member appear in a separate group.
 
-![Appointments screen with Add appointment action](Assets.xcassets/HelpAppointments.imageset/appointments.png)
 
-![Today hourly schedule centered around the current time](Assets.xcassets/HelpToday.imageset/today.png)
+
+
 
 ## Enter medicines and vitamins
 
@@ -47,7 +47,9 @@ In **Appointments**, use the display selector to group the selected person’s a
 
 Reminders are prompts only. Health Tracker does not decide or recommend when or how much medicine to take.
 
-![Meds and vitamins screen showing add action, medication history, and guidance](Assets.xcassets/HelpMedsVitamins.imageset/meds-vitamins.png)
+![Current Meds/Vitamins screen](assets/health-tracker-screen-17.png)
+
+![Current medicine details card](assets/health-tracker-screen-19.png)
 
 ## Record vaccinations and other health details
 
@@ -55,7 +57,9 @@ Reminders are prompts only. Health Tracker does not decide or recommend when or 
 2. Choose a vaccine, enter the date received, and add any available details. Select **Save**.
 3. To record other information such as allergies, conditions, or emergency contacts, use **Add health detail** in the **Other health details** area of the screen.
 
-![Vaccines screen with vaccination and other health details areas](Assets.xcassets/HelpVaccines.imageset/vaccines.png)
+![Current Vaccines screen](assets/health-tracker-screen-27.png)
+
+![Current vaccination entry form](assets/health-tracker-screen-26.png)
 
 ## Enter visit notes
 
@@ -63,7 +67,7 @@ Reminders are prompts only. Health Tracker does not decide or recommend when or 
 2. Enter the date, select a care team member if applicable, and add questions, notes from the visit, and follow-up steps.
 3. Select **Save**. These notes can help you prepare for a future conversation with your care team.
 
-![Visit Notes screen with Add visit note action](Assets.xcassets/HelpVisitNotes.imageset/visit-notes.png)
+![Current Visit Notes screen](assets/health-tracker-screen-28.png)
 
 ## Note side effects
 
@@ -71,13 +75,15 @@ Reminders are prompts only. Health Tracker does not decide or recommend when or 
 2. Record what you noticed and when, choose an intensity from 1 to 5, and optionally link a medicine and add notes.
 3. Select **Save**. This journal records your observations; it does not determine what caused an effect or what action to take. Discuss concerns with your clinician or pharmacist.
 
-![Side Effects screen with add action and journal guidance](Assets.xcassets/HelpSideEffects.imageset/side-effects.png)
+
 
 ## Settings
 
 Each Settings area opens separately. Select a section to expand it.
 
-![Settings screen listing the available settings sections](Assets.xcassets/HelpSettings.imageset/settings.png)
+![Current Settings screen](assets/health-tracker-screen-21.png)
+
+![Reminder alert settings](assets/health-tracker-screen-23.png)
 
 - **Personal information:** Choose or add a person, update their name and optional details, or permanently delete the selected person and their local records. Deleting the only person requires confirmation and creates a new empty profile. This cannot be undone; exported files are not deleted.
 - **Language:** Choose the language for the app interface. Information you enter, such as medicine names, stays as entered.
@@ -99,6 +105,12 @@ A physician summary can be prepared for a selected person and a 7, 30 or 90 day 
 Under **Vaccines**, use **Schedule booster** on a recorded vaccine to create an appointment with a reminder lead time. Follow dates from your care team and manage the appointment separately.
 
 The **Help** and **Privacy policy** links are at the bottom of the home screen.
+
+## Receive appointment reminders on Apple Watch
+
+Health Tracker schedules appointment reminders as notifications on your iPhone. If your iPhone is paired with an Apple Watch, iOS can deliver eligible iPhone notifications to the watch according to your Apple Watch notification settings. In the **Watch** app on iPhone, open **My Watch → Notifications** and make sure Health Tracker alerts are allowed or mirrored. A notification generally appears on the iPhone when it is unlocked; when the iPhone is locked or asleep, it may appear on the Apple Watch if the watch is unlocked and notification settings allow it. Health Tracker does not include a separate watch app or directly sync notebook records to Apple Watch. Delivery depends on iPhone and watch settings, connection, Focus, and operating-system behavior.
+
+For Apple's current notification behavior and controls, see [Notifications on your Apple Watch](https://support.apple.com/en-ca/108369).
 
 ## Review, archive, and print records
 
