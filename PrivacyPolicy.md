@@ -6,6 +6,19 @@
 
 Health Tracker is a personal recordkeeping app for organizing health information and reminders. It is not a medical service and does not provide medical advice, diagnosis, or treatment recommendations.
 
+## Contents
+
+- [At a glance](#at-a-glance)
+- [Information you enter](#information-you-enter)
+- [Storage and use](#storage-and-use)
+- [App lock](#app-lock)
+- [Notifications and Apple Watch](#notifications-and-apple-watch)
+- [Previously created iCloud shares and Watch data](#previously-created-icloud-shares-and-watch-data)
+- [Export and transfer](#export-and-transfer)
+- [Retention and deletion](#retention-and-deletion)
+- [Children and other people’s information](#children-and-other-peoples-information)
+- [Contact](#contact)
+
 ## At a glance
 
 | Topic | How Health Tracker works |
